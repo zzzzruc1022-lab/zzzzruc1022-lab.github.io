@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tt-overview",
+    "target": "pacing",
+    "asset": "pacing_overview.png",
+    "background": "#101214",
+    "lineColor": "#b9b941",
+    "lineWidth": 8,
+    "events": 15,
+    "sha256": "d93cc62fac1d342ed4d96716d4b4c308b36685f445d72d862a338778d79cbf60"
+  },
+  {
+    "id": "tt-area-01",
+    "target": "r0",
+    "asset": "pacing_r0.png",
+    "background": "#101214",
+    "lineColor": "#b9b941",
+    "lineWidth": 8,
+    "events": 11,
+    "sha256": "77e3bfeb6e6a719735e6dfbf8590cda69b90415302ff604fe9079b1e189dbd08"
+  },
+  {
+    "id": "tt-area-02",
+    "target": "r1",
+    "asset": "pacing_r1.png",
+    "background": "#101214",
+    "lineColor": "#b9b941",
+    "lineWidth": 8,
+    "events": 11,
+    "sha256": "87ddb3f486d142ec4e73ccee11ab56b3fefc86c6b6518175d9ec52e7461d6bd2"
+  },
+  {
+    "id": "tt-area-03",
+    "target": "r2",
+    "asset": "pacing_r2.png",
+    "background": "#101214",
+    "lineColor": "#b9b941",
+    "lineWidth": 8,
+    "events": 13,
+    "sha256": "9b8cd00e38f34cf8d2d319d1e6f4d1f367990567c3a08da2e69b1def9d0cbfd2"
+  },
+  {
+    "id": "tt-area-04",
+    "target": "r3",
+    "asset": "pacing_r3.png",
+    "background": "#101214",
+    "lineColor": "#b9b941",
+    "lineWidth": 8,
+    "events": 12,
+    "sha256": "abbdc2672cf1137a1b2766ba653bd75add0a79e5c7adfbb4375e39c562d35f58"
+  },
+  {
+    "id": "tt-area-05",
+    "target": "r4",
+    "asset": "pacing_r4.png",
+    "background": "#101214",
+    "lineColor": "#b9b941",
+    "lineWidth": 8,
+    "events": 12,
+    "sha256": "8d9e7ff647d02c47863cec8fe29617d9e5d7a0a3252118e33adbe336cd75a757"
+  }
+]

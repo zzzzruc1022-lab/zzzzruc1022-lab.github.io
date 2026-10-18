@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111414">
+  <meta name="description" content="关卡简图工坊：用于关卡策划的轻量绘图工具，支持空间三视图、游玩节奏曲线与图稿导出。">
+  <title>关卡简图工坊 · 张锦霖的作品集</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header"><div class="wrap header-inner"><a class="brand" href="../index.html">张锦霖</a><nav aria-label="网站导航"><a href="../index.html#projects">返回作品列表</a><a href="mailto:zhangjinlin27@163.com">邮箱</a></nav></div></header>
+  <main id="main" class="wrap">
+    <div class="detail-hero">
+      <a class="back-link" href="../index.html#projects">返回作品列表</a>
+      <h1>关卡简图工坊</h1>
+      <p class="detail-lead">用于关卡策划的轻量绘图工具：画空间布局，也整理游玩节奏。</p>
+      <div class="actions" aria-label="工具入口">
+        <a class="gold-button" href="https://zzzzruc1022-lab.github.io/level-diagram-studio/" target="_blank" rel="noopener noreferrer">在线使用</a>
+        <a class="button" href="https://www.bilibili.com/video/BV1wJJ866EK5/?vd_source=6fca702650e70ba80bea5cd6d005a37a" target="_blank" rel="noopener noreferrer">B站演示</a>
+        <a class="button" href="https://github.com/zzzzruc1022-lab/level-diagram-studio" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+      </div>
+    </div>
+    <dl class="project-facts">
+      <div><dt>项目类型</dt><dd>关卡策划工具</dd></div>
+      <div><dt>我的工作</dt><dd>需求与交互设计 / AI 辅助实现 / 使用验证</dd></div>
+      <div><dt>使用方式</dt><dd>在线网页 / 离线网页 / Windows</dd></div>
+    </dl>
+    <nav class="section-nav" aria-label="本页目录"><a href="#overview">工具概述</a><a href="#spatial">空间简图</a><a href="#pacing">游玩节奏</a><a href="#decisions">设计与迭代</a><a href="#export">保存与输出</a></nav>
+
+    <section class="detail-section" id="overview" aria-labelledby="overview-title">
+      <div class="section-heading"><h2 id="overview-title">工具概述</h2><p>在整理关卡方案时，空间关系、玩家路线和体验节奏往往需要分别绘制。我把这些表达需求放进一个轻量工具中，让图稿可以继续编辑，也能直接用于策划文档与作品展示。</p></div>
+      <figure class="wide-media"><a class="image-link" href="../assets/studio/spatial-3d.png" target="_blank" rel="noopener" aria-label="查看关卡简图工坊立体视图原图"><img src="../assets/studio/spatial-3d.png" width="1600" height="1000" alt="工具实际界面：左侧管理图稿和组件，中间编辑空间，右侧调整属性"></a><figcaption>实际工具界面。空间、路线和文字共同组成一张关卡简图；点击图片可查看原图。</figcaption></figure>
+    </section>
+
+    <section class="detail-section" id="spatial" aria-labelledby="spatial-title">
+      <div class="section-heading"><h2 id="spatial-title">空间简图</h2><p>同一个空间可以切换平面、立面和立体视图。平台、墙壁、空洞和楼梯用于组织层次，路线与文字补充玩家如何通过这里。调整空间时，不必分别重画三套图。</p></div>
+      <div class="view-grid">
+        <figure><h3>平面</h3><a class="image-link" href="../assets/studio/spatial-plan.png" target="_blank" rel="noopener" aria-label="查看平面视图原图"><img src="../assets/studio/spatial-plan.png" width="1600" height="1000" alt="同一示例空间的平面视图，可看到平台轮廓、楼梯和路线" loading="lazy"></a><figcaption>观察平台轮廓、组件位置与路线。</figcaption></figure>
+        <figure><h3>立面</h3><a class="image-link" href="../assets/studio/spatial-elevation.png" target="_blank" rel="noopener" aria-label="查看立面视图原图"><img src="../assets/studio/spatial-elevation.png" width="1600" height="1000" alt="同一示例空间的立面视图，展示两层平台与连接关系" loading="lazy"></a><figcaption>检查层高、上下关系与连接位置。</figcaption></figure>
+        <figure><h3>立体</h3><a class="image-link" href="../assets/studio/spatial-3d.png" target="_blank" rel="noopener" aria-label="查看立体视图原图"><img src="../assets/studio/spatial-3d.png" width="1600" height="1000" alt="同一示例空间的立体视图，展示两层平台与多种楼梯" loading="lazy"></a><figcaption>一起说明空间层次和通行方向。</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="detail-section" id="pacing" aria-labelledby="pacing-title">
+      <div class="section-heading"><h2 id="pacing-title">游玩节奏</h2><p>曲线图可以调整阶段、事件、曲线和坐标轴。用它把探索、战斗与演出放到同一条流程里，再结合空间图检查体验如何变化。图中的强度由设计者定义，示意曲线不等于玩家测试数据。</p></div>
+      <figure class="wide-media"><a class="image-link" href="../assets/studio/pacing-editor.png" target="_blank" rel="noopener" aria-label="查看曲线编辑界面原图"><img src="../assets/studio/pacing-editor.png" width="1600" height="1000" alt="曲线编辑界面，包含事件节点、游玩阶段和右侧坐标轴属性" loading="lazy"></a><figcaption>曲线编辑界面：调整节点、事件名称、阶段与坐标轴。</figcaption></figure>
+      <figure class="example-figure"><img src="../作品集网站示意/assets/pacing_overview.png" width="4000" height="2000" alt="使用关卡简图工坊制作的雷鸣神庙总关卡游玩节奏图，黑色背景与黄绿色线条" loading="lazy"><figcaption>在雷鸣神庙中的实际使用：总关卡与五个区域分别整理节奏。<a href="../作品集网站示意/index.html?view=portfolio#pacing">查看雷鸣神庙案例</a></figcaption></figure>
+    </section>
+
+    <section class="detail-section" id="decisions" aria-labelledby="decisions-title">
+      <div class="section-heading"><h2 id="decisions-title">设计与迭代</h2><p>制作中主要围绕绘图、检查和输出这几步反复使用、调整。功能取舍以关卡图示表达为依据，避免把简单绘图变成复杂建模。</p></div>
+      <div class="decision-list">
+        <article class="decision"><h3>把范围留在简图表达</h3><p>用少量基础组件组织空间，提供路线、文字与标记。立体视图帮助理解层次，精细形状仍在平面与立面中调整，不承担完整三维建模软件的工作。</p></article>
+        <article class="decision"><h3>让多视图共用一份空间</h3><p>楼层、组件与路线在同一工程中管理。切换视图是换一个角度观察，而不是切换到另一份需要手动同步的图稿；吸附与对齐帮助保持连接关系。</p></article>
+        <article class="decision"><h3>在输出前看清图稿</h3><p>导出前可检查背景、网格、尺寸与取景，选择完整图稿或当前视野。预览与输出使用一致的取景规则，减少导出后才发现裁切、留白或比例问题的反复操作。</p></article>
+      </div>
+    </section>
+
+    <section class="detail-section" id="export" aria-labelledby="export-title">
+      <div class="save-layout"><div><h2 id="export-title">保存与输出</h2><p class="storage-note">无需账号，可在线使用，也有离线网页和 Windows 版本。更换浏览器或设备前，先下载工程。</p></div><div><ul><li><strong>继续编辑：</strong>下载 JSON 工程，再用“打开工程”恢复。</li><li><strong>用于展示：</strong>预览并导出 PNG / SVG，放入策划文档或作品页面。</li><li><strong>本机暂存：</strong>保存在当前浏览器或桌面程序中，各端暂存不会自动同步。</li></ul><p class="storage-note">图稿不会自动上传。程序使用范围与许可说明以 GitHub 仓库当前版本为准。</p><div class="actions"><a class="button" href="https://github.com/zzzzruc1022-lab/level-diagram-studio/releases/latest" target="_blank" rel="noopener noreferrer">查看发布与下载</a></div></div></div>
+    </section>
+    <div class="detail-end"><div class="actions"><a class="gold-button" href="https://zzzzruc1022-lab.github.io/level-diagram-studio/" target="_blank" rel="noopener noreferrer">在线使用</a><a class="button" href="https://www.bilibili.com/video/BV1wJJ866EK5/?vd_source=6fca702650e70ba80bea5cd6d005a37a" target="_blank" rel="noopener noreferrer">B站演示</a><a class="button" href="https://github.com/zzzzruc1022-lab/level-diagram-studio" target="_blank" rel="noopener noreferrer">GitHub 仓库</a></div></div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a href="../index.html#projects">返回作品列表</a><a href="../作品集网站示意/index.html?view=portfolio">上一作品：雷鸣神庙</a></div></footer>
+</body>
+</html>

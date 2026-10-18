@@ -1,0 +1,1567 @@
+{
+  "format": "level-spatial-editor",
+  "version": 7,
+  "documents": [
+    {
+      "id": "tt-overview",
+      "type": "curve",
+      "name": "00｜总关卡游玩节奏",
+      "width": 2000,
+      "height": 1000,
+      "background": "#101214",
+      "gridVisible": false,
+      "objects": [],
+      "counters": {
+        "event": 1
+      },
+      "curve": {
+        "title": "雷鸣神庙｜总关卡游玩节奏",
+        "titleSize": 42,
+        "subtitle": "体验强度示意 · 非实测；阶段等宽不代表时长",
+        "subtitleSize": 23,
+        "xAxis": {
+          "mode": "stages",
+          "title": "区域推进",
+          "titleSize": 28,
+          "unit": "",
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-overview-x0",
+              "label": "开始",
+              "value": 0
+            },
+            {
+              "id": "tt-overview-x1",
+              "label": "结束",
+              "value": 1
+            }
+          ]
+        },
+        "yAxis": {
+          "title": "体验强度/情绪波动",
+          "titleSize": 28,
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-overview-y0",
+              "label": "舒缓",
+              "value": 0
+            },
+            {
+              "id": "tt-overview-y1",
+              "label": "适中",
+              "value": 0.5
+            },
+            {
+              "id": "tt-overview-y2",
+              "label": "高潮",
+              "value": 1,
+              "customLabel": true
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "tt-overview-s0",
+            "label": "出生点山路\n—武器库",
+            "color": "#869baf"
+          },
+          {
+            "id": "tt-overview-s1",
+            "label": "露天庭院—柱厅\n—祭祀广场",
+            "color": "#8fa895"
+          },
+          {
+            "id": "tt-overview-s2",
+            "label": "第一塔楼",
+            "color": "#b49a79"
+          },
+          {
+            "id": "tt-overview-s3",
+            "label": "第二塔楼",
+            "color": "#a294b0"
+          },
+          {
+            "id": "tt-overview-s4",
+            "label": "最终塔楼\n与灾变逃离",
+            "color": "#bb967e"
+          }
+        ],
+        "events": [
+          {
+            "id": "tt-overview-e0",
+            "label": "",
+            "x": 0,
+            "y": 0.15345387928000315,
+            "stage": "tt-overview-s0",
+            "fraction": 0,
+            "labelPosition": "below",
+            "labelOffset": [
+              52,
+              58
+            ]
+          },
+          {
+            "id": "tt-overview-e1",
+            "label": "",
+            "x": 0.0990529361358318,
+            "y": 0.4925843594548905,
+            "stage": "tt-overview-s0",
+            "fraction": 0.49526468067915896,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-overview-e3",
+            "label": "",
+            "x": 0.1795142886640782,
+            "y": 0.4449871508425923,
+            "stage": "tt-overview-s0",
+            "fraction": 0.897571443320391,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-overview-e4",
+            "label": "",
+            "x": 0.2654124281364392,
+            "y": 0.5996782490536059,
+            "stage": "tt-overview-s1",
+            "fraction": 0.3270621406821961,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-overview-e7",
+            "label": "",
+            "x": 0.33173851620584244,
+            "y": 0.2932709490952831,
+            "stage": "tt-overview-s1",
+            "fraction": 0.6586925810292121,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-overview-e9",
+            "label": "",
+            "x": 0.4024140504216617,
+            "y": 0.558030492926626,
+            "stage": "tt-overview-s2",
+            "fraction": 0.012070252108308477,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-overview-e11",
+            "label": "",
+            "x": 0.49698729117087803,
+            "y": 0.2712120200809057,
+            "stage": "tt-overview-s2",
+            "fraction": 0.48493645585439005,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-overview-e15",
+            "label": "",
+            "x": 0.6329250733297057,
+            "y": 0.6799985244017716,
+            "stage": "tt-overview-s3",
+            "fraction": 0.16462536664852845,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-overview-e17",
+            "label": "",
+            "x": 0.7006201306035206,
+            "y": 0.7280158292894822,
+            "stage": "tt-overview-s3",
+            "fraction": 0.503100653017603,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-overview-e19",
+            "label": "",
+            "x": 0.7557917215007572,
+            "y": 0.43011300896616245,
+            "stage": "tt-overview-s3",
+            "fraction": 0.7789586075037862,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-overview-e21",
+            "label": "",
+            "x": 0.8039151421497178,
+            "y": 0.8053615486160339,
+            "stage": "tt-overview-s4",
+            "fraction": 0.019575710748589437,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-overview-e22",
+            "label": "",
+            "x": 0.8354473201602075,
+            "y": 0.5019290316407184,
+            "stage": "tt-overview-s4",
+            "fraction": 0.17723660080103798,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-overview-e25",
+            "label": "",
+            "x": 0.9689057064237239,
+            "y": 0.920959690888359,
+            "stage": "tt-overview-s4",
+            "fraction": 0.8445285321186198,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-overview-e26",
+            "label": "",
+            "x": 1,
+            "y": 0.38846536631987905,
+            "stage": "tt-overview-s4",
+            "fraction": 1,
+            "labelPosition": "above",
+            "labelOffset": [
+              -62,
+              -42
+            ]
+          },
+          {
+            "id": "o-mvbxew5b-ewppl2i",
+            "label": "",
+            "x": 0.668806448619749,
+            "y": 0.5699298518200487,
+            "stage": "tt-overview-s3",
+            "fraction": 0.344032243098745,
+            "labelPosition": "above"
+          }
+        ],
+        "showBands": true,
+        "lineColor": "#b9b941",
+        "lineWidth": 8,
+        "outlineColor": "#ffffff",
+        "outlineWidth": 0,
+        "fonts": {
+          "x": 25,
+          "y": 26,
+          "event": 26
+        }
+      }
+    },
+    {
+      "id": "tt-area-01",
+      "type": "curve",
+      "name": "01｜出生点山路—武器库",
+      "width": 2000,
+      "height": 1000,
+      "background": "#101214",
+      "gridVisible": false,
+      "objects": [],
+      "counters": {},
+      "curve": {
+        "title": "区域 01｜出生点山路—武器库 · 游玩节奏",
+        "titleSize": 42,
+        "subtitle": "体验强度示意 · 非实测；阶段等宽不代表时长",
+        "subtitleSize": 23,
+        "xAxis": {
+          "mode": "stages",
+          "title": "游玩阶段",
+          "titleSize": 28,
+          "unit": "",
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-area-01-x0",
+              "label": "开始",
+              "value": 0
+            },
+            {
+              "id": "tt-area-01-x1",
+              "label": "结束",
+              "value": 1
+            }
+          ]
+        },
+        "yAxis": {
+          "title": "体验强度/情绪波动",
+          "titleSize": 28,
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-area-01-y0",
+              "label": "舒缓",
+              "value": 0
+            },
+            {
+              "id": "tt-area-01-y1",
+              "label": "适中",
+              "value": 0.5
+            },
+            {
+              "id": "tt-area-01-y2",
+              "label": "高潮",
+              "value": 1,
+              "customLabel": true
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "tt-area-01-s0",
+            "label": "初见神庙",
+            "color": "#869baf"
+          },
+          {
+            "id": "tt-area-01-s1",
+            "label": "危险教学",
+            "color": "#8fa895"
+          },
+          {
+            "id": "tt-area-01-s2",
+            "label": "侧路攀爬",
+            "color": "#b49a79"
+          },
+          {
+            "id": "tt-area-01-s3",
+            "label": "观景与返程",
+            "color": "#a294b0"
+          },
+          {
+            "id": "tt-area-01-s4",
+            "label": "戒指与开门",
+            "color": "#bb967e"
+          }
+        ],
+        "events": [
+          {
+            "id": "tt-area-01-e0",
+            "label": "远望神庙",
+            "x": 0.015,
+            "y": 0.18,
+            "stage": "tt-area-01-s0",
+            "fraction": 0.075,
+            "labelPosition": "below",
+            "labelOffset": [
+              52,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-01-e1",
+            "label": "接近黑树",
+            "x": 0.15,
+            "y": 0.27,
+            "stage": "tt-area-01-s0",
+            "fraction": 0.75,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-01-e2",
+            "label": "树雷预警",
+            "x": 0.2306181862550429,
+            "y": 0.5074585013313208,
+            "stage": "tt-area-01-s1",
+            "fraction": 0.15309093127521445,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-01-e3",
+            "label": "基础攻击",
+            "x": 0.34,
+            "y": 0.4,
+            "stage": "tt-area-01-s1",
+            "fraction": 0.7000000000000002,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-01-e4",
+            "label": "正门受阻",
+            "x": 0.44,
+            "y": 0.32,
+            "stage": "tt-area-01-s2",
+            "fraction": 0.20000000000000018,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-01-e5",
+            "label": "侧路攀爬",
+            "x": 0.5350666413385714,
+            "y": 0.41226408410672466,
+            "stage": "tt-area-01-s2",
+            "fraction": 0.6753332066928568,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-01-e6",
+            "label": "平台观景",
+            "x": 0.6329250733297057,
+            "y": 0.21295044678572417,
+            "stage": "tt-area-01-s3",
+            "fraction": 0.16462536664852845,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-01-e7",
+            "label": "发现下行墙洞",
+            "x": 0.7438314289819842,
+            "y": 0.33491836478017306,
+            "stage": "tt-area-01-s3",
+            "fraction": 0.719157144909921,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-01-e8",
+            "label": "拾戒指／阅读",
+            "x": 0.84,
+            "y": 0.2,
+            "stage": "tt-area-01-s4",
+            "fraction": 0.20000000000000018,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-01-e9",
+            "label": "首次校准",
+            "x": 0.95,
+            "y": 0.35,
+            "stage": "tt-area-01-s4",
+            "fraction": 0.75,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-01-e10",
+            "label": "开门进入庭院",
+            "x": 0.9950012219235298,
+            "y": 0.361691865550026,
+            "stage": "tt-area-01-s4",
+            "fraction": 0.9750061096176488,
+            "labelPosition": "below",
+            "labelOffset": [
+              -62,
+              58
+            ]
+          }
+        ],
+        "showBands": true,
+        "lineColor": "#b9b941",
+        "lineWidth": 8,
+        "outlineColor": "#ffffff",
+        "outlineWidth": 0,
+        "fonts": {
+          "x": 25,
+          "y": 26,
+          "event": 26
+        }
+      }
+    },
+    {
+      "id": "tt-area-02",
+      "type": "curve",
+      "name": "02｜露天庭院—柱厅—祭祀广场",
+      "width": 2000,
+      "height": 1000,
+      "background": "#101214",
+      "gridVisible": false,
+      "objects": [],
+      "counters": {},
+      "curve": {
+        "title": "区域 02｜露天庭院—柱厅—祭祀广场 · 游玩节奏",
+        "titleSize": 42,
+        "subtitle": "体验强度示意 · 非实测；阶段等宽不代表时长",
+        "subtitleSize": 23,
+        "xAxis": {
+          "mode": "stages",
+          "title": "游玩阶段",
+          "titleSize": 28,
+          "unit": "",
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-area-02-x0",
+              "label": "开始",
+              "value": 0
+            },
+            {
+              "id": "tt-area-02-x1",
+              "label": "结束",
+              "value": 1
+            }
+          ]
+        },
+        "yAxis": {
+          "title": "体验强度/情绪波动",
+          "titleSize": 28,
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-area-02-y0",
+              "label": "舒缓",
+              "value": 0
+            },
+            {
+              "id": "tt-area-02-y1",
+              "label": "适中",
+              "value": 0.5
+            },
+            {
+              "id": "tt-area-02-y2",
+              "label": "高潮",
+              "value": 1,
+              "customLabel": true
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "tt-area-02-s0",
+            "label": "庭院观察",
+            "color": "#869baf"
+          },
+          {
+            "id": "tt-area-02-s1",
+            "label": "引雷与投掷",
+            "color": "#8fa895"
+          },
+          {
+            "id": "tt-area-02-s2",
+            "label": "柱厅支路",
+            "color": "#b49a79"
+          },
+          {
+            "id": "tt-area-02-s3",
+            "label": "壁画与神像",
+            "color": "#a294b0"
+          },
+          {
+            "id": "tt-area-02-s4",
+            "label": "广场探索",
+            "color": "#bb967e"
+          }
+        ],
+        "events": [
+          {
+            "id": "tt-area-02-e0",
+            "label": "掩体观察",
+            "x": 0,
+            "y": 0.37061644146044126,
+            "stage": "tt-area-02-s0",
+            "fraction": 0,
+            "labelPosition": "below",
+            "labelOffset": [
+              52,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-02-e1",
+            "label": "比较路线风险",
+            "x": 0.09579095522054577,
+            "y": 0.5104332843143281,
+            "stage": "tt-area-02-s0",
+            "fraction": 0.47895477610272885,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-02-e2",
+            "label": "主动引雷",
+            "x": 0.2327929508060611,
+            "y": 0.5937285696068944,
+            "stage": "tt-area-02-s1",
+            "fraction": 0.16396475403030553,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-02-e3",
+            "label": "投掷清敌",
+            "x": 0.3676199744515066,
+            "y": 0.5729046348030561,
+            "stage": "tt-area-02-s1",
+            "fraction": 0.838099872257533,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-02-e4",
+            "label": "发现奖励",
+            "x": 0.4426447889025003,
+            "y": 0.40928907416232396,
+            "stage": "tt-area-02-s2",
+            "fraction": 0.2132239445125017,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-02-e5",
+            "label": "临海窄边绕行",
+            "x": 0.522018800633048,
+            "y": 0.42416321603875407,
+            "stage": "tt-area-02-s2",
+            "fraction": 0.6100940031652398,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-02-e6",
+            "label": "取得奖励",
+            "x": 0.6003055959993276,
+            "y": 0.47176065161244535,
+            "stage": "tt-area-02-s3",
+            "fraction": 0.00152797999663834,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-02-e7",
+            "label": "阅读壁画",
+            "x": 0.6818542893252728,
+            "y": 0.3081450909717134,
+            "stage": "tt-area-02-s3",
+            "fraction": 0.40927144662636383,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-02-e8",
+            "label": "仰视神像",
+            "x": 0.7699268615261694,
+            "y": 0.38251580035386434,
+            "stage": "tt-area-02-s3",
+            "fraction": 0.849634307630847,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-02-e9",
+            "label": "广场探索与战斗",
+            "x": 0.860174032366843,
+            "y": 0.49555914243789784,
+            "stage": "tt-area-02-s4",
+            "fraction": 0.3008701618342151,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-02-e10",
+            "label": "确认第一塔入口",
+            "x": 0.9895646423684668,
+            "y": 0.37061644146044126,
+            "stage": "tt-area-02-s4",
+            "fraction": 0.9478232118423335,
+            "labelPosition": "above",
+            "labelOffset": [
+              -62,
+              -42
+            ]
+          }
+        ],
+        "showBands": true,
+        "lineColor": "#b9b941",
+        "lineWidth": 8,
+        "outlineColor": "#ffffff",
+        "outlineWidth": 0,
+        "fonts": {
+          "x": 25,
+          "y": 26,
+          "event": 26
+        }
+      }
+    },
+    {
+      "id": "tt-area-03",
+      "type": "curve",
+      "name": "03｜第一塔楼",
+      "width": 2000,
+      "height": 1000,
+      "background": "#101214",
+      "gridVisible": false,
+      "objects": [],
+      "counters": {},
+      "curve": {
+        "title": "区域 03｜第一塔楼 · 游玩节奏",
+        "titleSize": 42,
+        "subtitle": "体验强度示意 · 非实测；阶段等宽不代表时长",
+        "subtitleSize": 23,
+        "xAxis": {
+          "mode": "stages",
+          "title": "游玩阶段",
+          "titleSize": 28,
+          "unit": "",
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-area-03-x0",
+              "label": "开始",
+              "value": 0
+            },
+            {
+              "id": "tt-area-03-x1",
+              "label": "结束",
+              "value": 1
+            }
+          ]
+        },
+        "yAxis": {
+          "title": "体验强度/情绪波动",
+          "titleSize": 28,
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-area-03-y0",
+              "label": "舒缓",
+              "value": 0
+            },
+            {
+              "id": "tt-area-03-y1",
+              "label": "适中",
+              "value": 0.5
+            },
+            {
+              "id": "tt-area-03-y2",
+              "label": "高潮",
+              "value": 1,
+              "customLabel": true
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "tt-area-03-s0",
+            "label": "搜核开门",
+            "color": "#869baf"
+          },
+          {
+            "id": "tt-area-03-s1",
+            "label": "升降停靠",
+            "color": "#8fa895"
+          },
+          {
+            "id": "tt-area-03-s2",
+            "label": "平台观景",
+            "color": "#b49a79"
+          },
+          {
+            "id": "tt-area-03-s3",
+            "label": "取奖与攀爬",
+            "color": "#a294b0"
+          },
+          {
+            "id": "tt-area-03-s4",
+            "label": "塔顶充能",
+            "color": "#bb967e"
+          }
+        ],
+        "events": [
+          {
+            "id": "tt-area-03-e0",
+            "label": "门缺少核心",
+            "x": 0,
+            "y": 0.43903735791518433,
+            "stage": "tt-area-03-s0",
+            "fraction": 0,
+            "labelPosition": "above",
+            "labelOffset": [
+              52,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-03-e1",
+            "label": "战斗取核",
+            "x": 0.09,
+            "y": 0.54,
+            "stage": "tt-area-03-s0",
+            "fraction": 0.44999999999999996,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-03-e2",
+            "label": "返回校准",
+            "x": 0.1762523492266025,
+            "y": 0.361691865550026,
+            "stage": "tt-area-03-s0",
+            "fraction": 0.8812617461330124,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-03-e3",
+            "label": "升降窥见奖励",
+            "x": 0.24584054264472283,
+            "y": 0.2873211561678751,
+            "stage": "tt-area-03-s1",
+            "fraction": 0.22920271322361407,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-03-e4",
+            "label": "平台卡住／找路",
+            "x": 0.3632708601275734,
+            "y": 0.43011300896616245,
+            "stage": "tt-area-03-s1",
+            "fraction": 0.8163543006378671,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-03-e5",
+            "label": "外凸平台观景",
+            "x": 0.47091498599770387,
+            "y": 0.21592522976873135,
+            "stage": "tt-area-03-s2",
+            "fraction": 0.35457492998851947,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-03-e6",
+            "label": "下行回收奖励",
+            "x": 0.614440653069119,
+            "y": 0.27542179727445204,
+            "stage": "tt-area-03-s3",
+            "fraction": 0.07220326534559485,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-03-e7",
+            "label": "墙洞转外墙",
+            "x": 0.6862034866048267,
+            "y": 0.48960957647188313,
+            "stage": "tt-area-03-s3",
+            "fraction": 0.4310174330241332,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-03-e8",
+            "label": "回收远望奖励",
+            "x": 0.7318708046407284,
+            "y": 0.40036472521330174,
+            "stage": "tt-area-03-s3",
+            "fraction": 0.6593540232036421,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-03-e9",
+            "label": "断梯与外墙攀爬",
+            "x": 0.79,
+            "y": 0.58,
+            "stage": "tt-area-03-s3",
+            "fraction": 0.9500000000000002,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-03-e10",
+            "label": "塔顶引雷充能",
+            "x": 0.87,
+            "y": 0.48,
+            "stage": "tt-area-03-s4",
+            "fraction": 0.34999999999999964,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-03-e11",
+            "label": "法杖成桥演出",
+            "x": 0.94,
+            "y": 0.68,
+            "stage": "tt-area-03-s4",
+            "fraction": 0.6999999999999993,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-03-e12",
+            "label": "过桥前往第二塔",
+            "x": 1,
+            "y": 0.4033395081963091,
+            "stage": "tt-area-03-s4",
+            "fraction": 1,
+            "labelPosition": "above",
+            "labelOffset": [
+              -62,
+              -42
+            ]
+          }
+        ],
+        "showBands": true,
+        "lineColor": "#b9b941",
+        "lineWidth": 8,
+        "outlineColor": "#ffffff",
+        "outlineWidth": 0,
+        "fonts": {
+          "x": 25,
+          "y": 26,
+          "event": 26
+        }
+      }
+    },
+    {
+      "id": "tt-area-04",
+      "type": "curve",
+      "name": "04｜第二塔楼",
+      "width": 2000,
+      "height": 1000,
+      "background": "#101214",
+      "gridVisible": false,
+      "objects": [],
+      "counters": {},
+      "curve": {
+        "title": "区域 04｜第二塔楼 · 游玩节奏",
+        "titleSize": 42,
+        "subtitle": "体验强度示意 · 非实测；阶段等宽不代表时长",
+        "subtitleSize": 23,
+        "xAxis": {
+          "mode": "stages",
+          "title": "游玩阶段",
+          "titleSize": 28,
+          "unit": "",
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-area-04-x0",
+              "label": "开始",
+              "value": 0
+            },
+            {
+              "id": "tt-area-04-x1",
+              "label": "结束",
+              "value": 1
+            }
+          ]
+        },
+        "yAxis": {
+          "title": "体验强度/情绪波动",
+          "titleSize": 28,
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-area-04-y0",
+              "label": "舒缓",
+              "value": 0
+            },
+            {
+              "id": "tt-area-04-y1",
+              "label": "适中",
+              "value": 0.5
+            },
+            {
+              "id": "tt-area-04-y2",
+              "label": "高潮",
+              "value": 1,
+              "customLabel": true
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "tt-area-04-s0",
+            "label": "入口预览",
+            "color": "#869baf"
+          },
+          {
+            "id": "tt-area-04-s1",
+            "label": "屋顶准备",
+            "color": "#8fa895"
+          },
+          {
+            "id": "tt-area-04-s2",
+            "label": "守卫战斗",
+            "color": "#b49a79"
+          },
+          {
+            "id": "tt-area-04-s3",
+            "label": "外墙下降",
+            "color": "#a294b0"
+          },
+          {
+            "id": "tt-area-04-s4",
+            "label": "回升与传送",
+            "color": "#bb967e"
+          }
+        ],
+        "events": [
+          {
+            "id": "tt-area-04-e0",
+            "label": "红蓝尸体叙事",
+            "x": 0,
+            "y": 0.5491061439776039,
+            "stage": "tt-area-04-s0",
+            "fraction": 0,
+            "labelPosition": "below",
+            "labelOffset": [
+              52,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-04-e1",
+            "label": "破洞预览敌人",
+            "x": 0.10775157956180156,
+            "y": 0.6205019568960507,
+            "stage": "tt-area-04-s0",
+            "fraction": 0.5387578978090078,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-04-e2",
+            "label": "屋顶补充弹药",
+            "x": 0.23714206512999433,
+            "y": 0.34681772367359576,
+            "stage": "tt-area-04-s1",
+            "fraction": 0.1857103256499717,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-04-e3",
+            "label": "装置缺核／返回",
+            "x": 0.34587365623125454,
+            "y": 0.46581085868503747,
+            "stage": "tt-area-04-s1",
+            "fraction": 0.7293682811562727,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-04-e4",
+            "label": "跃下进入战斗",
+            "x": 0.41763665567820346,
+            "y": 0.6561999200956226,
+            "stage": "tt-area-04-s2",
+            "fraction": 0.08818327839101725,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-04-e5",
+            "label": "守卫抗雷／换手段",
+            "x": 0.53,
+            "y": 0.78,
+            "stage": "tt-area-04-s2",
+            "fraction": 0.6500000000000004,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-04-e6",
+            "label": "清场后发现断路",
+            "x": 0.6024803605503458,
+            "y": 0.3914401493028864,
+            "stage": "tt-area-04-s3",
+            "fraction": 0.012401802751729196,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-04-e7",
+            "label": "外凸平台下降",
+            "x": 0.69,
+            "y": 0.57,
+            "stage": "tt-area-04-s3",
+            "fraction": 0.44999999999999973,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-04-e8",
+            "label": "取得核心",
+            "x": 0.7764509063123621,
+            "y": 0.31111987395472057,
+            "stage": "tt-area-04-s3",
+            "fraction": 0.8822545315618107,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-04-e9",
+            "label": "升降捷径回顶",
+            "x": 0.85473745281178,
+            "y": 0.3081450909717134,
+            "stage": "tt-area-04-s4",
+            "fraction": 0.27368726405889987,
+            "labelPosition": "below",
+            "labelOffset": [
+              0,
+              58
+            ]
+          },
+          {
+            "id": "tt-area-04-e10",
+            "label": "补核充能",
+            "x": 0.93,
+            "y": 0.44,
+            "stage": "tt-area-04-s4",
+            "fraction": 0.6500000000000004,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-04-e11",
+            "label": "化雷传送",
+            "x": 1,
+            "y": 0.6175269469516502,
+            "stage": "tt-area-04-s4",
+            "fraction": 1,
+            "labelPosition": "above",
+            "labelOffset": [
+              -62,
+              -42
+            ]
+          }
+        ],
+        "showBands": true,
+        "lineColor": "#b9b941",
+        "lineWidth": 8,
+        "outlineColor": "#ffffff",
+        "outlineWidth": 0,
+        "fonts": {
+          "x": 25,
+          "y": 26,
+          "event": 26
+        }
+      }
+    },
+    {
+      "id": "tt-area-05",
+      "type": "curve",
+      "name": "05｜最终塔楼与灾变逃离",
+      "width": 2000,
+      "height": 1000,
+      "background": "#101214",
+      "gridVisible": false,
+      "objects": [],
+      "counters": {},
+      "curve": {
+        "title": "区域 05｜最终塔楼与灾变逃离 · 游玩节奏",
+        "titleSize": 42,
+        "subtitle": "体验强度示意 · 非实测；阶段等宽不代表时长",
+        "subtitleSize": 23,
+        "xAxis": {
+          "mode": "stages",
+          "title": "游玩阶段",
+          "titleSize": 28,
+          "unit": "",
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-area-05-x0",
+              "label": "开始",
+              "value": 0
+            },
+            {
+              "id": "tt-area-05-x1",
+              "label": "结束",
+              "value": 1
+            }
+          ]
+        },
+        "yAxis": {
+          "title": "体验强度/情绪波动",
+          "titleSize": 28,
+          "min": 0,
+          "max": 1,
+          "ticks": [
+            {
+              "id": "tt-area-05-y0",
+              "label": "舒缓",
+              "value": 0
+            },
+            {
+              "id": "tt-area-05-y1",
+              "label": "适中",
+              "value": 0.5
+            },
+            {
+              "id": "tt-area-05-y2",
+              "label": "高潮",
+              "value": 1,
+              "customLabel": true
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "tt-area-05-s0",
+            "label": "最终守卫",
+            "color": "#869baf"
+          },
+          {
+            "id": "tt-area-05-s1",
+            "label": "主动取宝",
+            "color": "#8fa895"
+          },
+          {
+            "id": "tt-area-05-s2",
+            "label": "塔底破障",
+            "color": "#b49a79"
+          },
+          {
+            "id": "tt-area-05-s3",
+            "label": "灾变返程",
+            "color": "#a294b0"
+          },
+          {
+            "id": "tt-area-05-s4",
+            "label": "正门与安全区",
+            "color": "#bb967e"
+          }
+        ],
+        "events": [
+          {
+            "id": "tt-area-05-e0",
+            "label": "抵达最终塔",
+            "x": 0,
+            "y": 0.5193578602247435,
+            "stage": "tt-area-05-s0",
+            "fraction": 0,
+            "labelPosition": "above",
+            "labelOffset": [
+              52,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e1",
+            "label": "击败最终守卫",
+            "x": 0.12732313323103536,
+            "y": 0.6859482038484831,
+            "stage": "tt-area-05-s0",
+            "fraction": 0.6366156661551768,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e2",
+            "label": "胜利／宝物出现",
+            "x": 0.23,
+            "y": 0.36,
+            "stage": "tt-area-05-s1",
+            "fraction": 0.15000000000000013,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e3",
+            "label": "取宝获得强化",
+            "x": 0.30781759934581354,
+            "y": 0.6889231003121872,
+            "stage": "tt-area-05-s1",
+            "fraction": 0.5390879967290676,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e4",
+            "label": "雷击顶楼崩塌",
+            "x": 0.3948028722268217,
+            "y": 0.8376645190764892,
+            "stage": "tt-area-05-s1",
+            "fraction": 0.9740143611341086,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e5",
+            "label": "掉落塔底",
+            "x": 0.4480813684575633,
+            "y": 0.5848041071771757,
+            "stage": "tt-area-05-s2",
+            "fraction": 0.2404068422878165,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e6",
+            "label": "冲撞破门",
+            "x": 0.5981309144039301,
+            "y": 0.7305706294777737,
+            "stage": "tt-area-05-s2",
+            "fraction": 0.9906545720196505,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e7",
+            "label": "广场雷暴奇观",
+            "x": 0.6546713915499577,
+            "y": 0.8703873588509635,
+            "stage": "tt-area-05-s3",
+            "fraction": 0.2733569577497885,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e8",
+            "label": "柱厅连续破障",
+            "x": 0.741656664430966,
+            "y": 0.9447580682331147,
+            "stage": "tt-area-05-s3",
+            "fraction": 0.7082833221548301,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e9",
+            "label": "庭院高速突破",
+            "x": 0.8319038352716395,
+            "y": 0.974506351985975,
+            "stage": "tt-area-05-s4",
+            "fraction": 0.1595191763581969,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e10",
+            "label": "冲破正门",
+            "x": 0.9145399108730938,
+            "y": 0.971531795964361,
+            "stage": "tt-area-05-s4",
+            "fraction": 0.5726995543654692,
+            "labelPosition": "above",
+            "labelOffset": [
+              0,
+              -42
+            ]
+          },
+          {
+            "id": "tt-area-05-e11",
+            "label": "进入安全区",
+            "x": 1,
+            "y": 0.2992205150612978,
+            "stage": "tt-area-05-s4",
+            "fraction": 1,
+            "labelPosition": "below",
+            "labelOffset": [
+              -62,
+              58
+            ]
+          }
+        ],
+        "showBands": true,
+        "lineColor": "#b9b941",
+        "lineWidth": 8,
+        "outlineColor": "#ffffff",
+        "outlineWidth": 0,
+        "fonts": {
+          "x": 25,
+          "y": 26,
+          "event": 26
+        }
+      }
+    }
+  ],
+  "activeDocument": "tt-overview"
+}
