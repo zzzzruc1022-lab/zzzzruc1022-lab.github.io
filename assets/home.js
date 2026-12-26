@@ -6,7 +6,7 @@
   const tooltip = document.querySelector('.object-title');
   const overlay = document.querySelector('.white-transition');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const fine = matchMedia('(hover: hover) and (pointer: fine) and (min-width: 701px)');
+  const fine = matchMedia('(hover: hover) and (pointer: fine) and (min-width: 701px) and (min-aspect-ratio: 1/1)');
   const links = [...scene.querySelectorAll('.exhibit')];
   let active = null;
   let keyboard = false;
@@ -35,11 +35,17 @@
   }
   function requestFrame(){if(!frame)frame=requestAnimationFrame(tick);}
 
+  function linkCenter(link,box) {
+    if (link.dataset.project !== 'metro') return box.left+box.width/2;
+    // Keep lettering aligned with the front door, not the receding left flank.
+    const matrix=link.querySelector('.train').getScreenCTM();
+    return matrix ? matrix.e + 809*matrix.a : box.left+box.width/2;
+  }
   function placeTitle() {
     if (!active) return;
     const box = active.getBoundingClientRect();
     const half = tooltip.offsetWidth/2;
-    const x = clamp(box.left+box.width/2,half+16,innerWidth-half-16);
+    const x = clamp(linkCenter(active,box),half+16,innerWidth-half-16);
     const y = clamp(box.bottom+10,16,innerHeight-tooltip.offsetHeight-20);
     tooltip.style.left = x+'px';
     tooltip.style.top = y+'px';
@@ -99,7 +105,7 @@
       select(link,false);
     });
     link.addEventListener('pointerleave',() => { if (active===link && !keyboard) hideTitle(); });
-    link.addEventListener('focus',() => select(link,true));
+    link.addEventListener('focus',() => { if (link.matches(':focus-visible')) select(link,true); });
     link.addEventListener('blur',() => { if (active===link) hideTitle(); });
     link.addEventListener('click',event => {
       if (event.button!==0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

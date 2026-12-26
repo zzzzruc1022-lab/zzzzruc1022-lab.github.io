@@ -25,21 +25,30 @@
 .home-page .scene__far { display: none; }
 .home-page .scene__lights { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
 .home-page .light { position: absolute; top: -8%; height: 85%; width: 15%; transform: translateX(-50%); background: linear-gradient(180deg, transparent 0%, rgba(242,244,243,.012) 30%, rgba(242,244,243,.05) 88%, transparent 100%); clip-path: polygon(44% 0, 56% 0, 100% 100%, 0 100%); mask-image: radial-gradient(ellipse at 50% 75%, #000 5%, transparent 70%); opacity: .7; }
-.home-page .light--door { left: 17%; }
-.home-page .light--model { left: 34%; }
-.home-page .light--statue { left: 51%; width: 23%; opacity: 1; }
-.home-page .light--pistol { left: 68%; }
-.home-page .light--sign { left: 84%; }
+.home-page .light--train { left: 50%; width: 26%; opacity: 1; }
+.home-page .light--door { left: 16.9%; }
+.home-page .light--model { left: 29.45%; }
+.home-page .light--statue { left: 73.55%; width: 13%; opacity: .83; }
+.home-page .light--pistol { left: 66.65%; }
+.home-page .light--sign { left: 85.8%; }
 .home-page .exhibit { position: absolute; display: block; transform: translateX(-50%); transform-origin: 50% 100%; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; outline: none; }
+.home-page .exhibit--train { left: 48.55%; bottom: 32.55%; width: 28.1%; height: 47.5%; z-index: 3; pointer-events: none; }
+.home-page .train { position: absolute; inset: 0; display: block; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.home-page .train__hit { pointer-events: fill; }
+.home-page .train__rim { opacity: 0; filter: drop-shadow(0 0 2.3px rgba(245,247,247,.65)); transition: opacity 120ms var(--ease-out); }
+.home-page .exhibit--train:focus-visible .train__rim { opacity: 1; transition: none; }
+@media (hover: hover) and (pointer: fine) {
+  .home-page .exhibit--train:hover .train__rim { opacity: 1; transition-duration: 160ms; }
+}
 .home-page .exhibit__ground { display: block; position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
 .home-page .ground__light { fill: #f4f5f3; opacity: .12; filter: blur(70px); }
 .home-page .ground__ambient { fill: #000; opacity: .52; filter: blur(30px); transform: translate(12px, 18px); }
 .home-page .ground__contact { fill: #000; opacity: .85; filter: blur(7px); }
-.home-page .exhibit--statue { left: 51%; bottom: 38%; width: 26%; height: 48%; z-index: 2; }
-.home-page .exhibit--model { left: 34%; bottom: 35%; width: 10%; height: 21%; z-index: 3; }
-.home-page .exhibit--pistol { left: 68%; bottom: 35%; width: 8%; height: 19%; z-index: 3; }
-.home-page .exhibit--door { left: 17%; bottom: 31%; width: 13%; height: 32%; z-index: 4; }
-.home-page .exhibit--sign { left: 84%; bottom: 30%; width: 12.5%; height: 33%; z-index: 4; }
+.home-page .exhibit--statue { left: 73.55%; bottom: 45%; width: 13%; height: 27%; z-index: 2; }
+.home-page .exhibit--model { left: 29.45%; bottom: 43.5%; width: 8.7%; height: 15.6%; z-index: 3; }
+.home-page .exhibit--pistol { left: 66.65%; bottom: 31.3%; width: 5.35%; height: 19.5%; z-index: 3; }
+.home-page .exhibit--door { left: 16.9%; bottom: 31.3%; width: 11.5%; height: 31.2%; z-index: 4; }
+.home-page .exhibit--sign { left: 85.8%; bottom: 30.5%; width: 11.6%; height: 31.6%; z-index: 4; }
 .home-page .exhibit__art, .home-page .exhibit__lit, .home-page .exhibit__edge { display: block; position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
 .home-page .exhibit__art { filter: brightness(.36) saturate(.6); }
 .home-page .exhibit__lit { filter: brightness(.9) contrast(1.04) saturate(.55); mask-image: var(--object-light); }
@@ -55,6 +64,9 @@
   .home-page .exhibit:hover .exhibit__edge { opacity: .85; transition-duration: 160ms; }
 }
 .home-page .object-title { --title-angle: 0deg; --title-skew: 0deg; position: fixed; top: 0; left: 0; z-index: 20; width: max-content; max-width: min(260px, calc(100vw - 32px)); pointer-events: none; opacity: 0; text-align: center; transform: translateX(-50%) perspective(650px) rotateZ(var(--title-angle)) skewX(var(--title-skew)); transform-origin: center top; text-shadow: 0 1px 6px rgba(0,0,0,.85); transition: opacity 120ms var(--ease-out); }
+.home-page .object-title[data-project="metro"] { margin-top: clamp(4px,2.7vh,30px); }
+.home-page .object-title[data-project="metro"] .object-title__name { font-size: clamp(16px, 1.42vw, 23px); letter-spacing: .09em; }
+.home-page .object-title[data-project="metro"] .object-title__action { font: 400 clamp(12px,1vw,16px)/1.6 "Gallery Serif","Songti SC",SimSun,serif; letter-spacing: .1em; }
 .home-page .object-title[data-project="noise"] { --title-angle: -6deg; --title-skew: -5deg; }
 .home-page .object-title[data-project="studio"] { --title-angle: -6deg; --title-skew: -4deg; }
 .home-page .object-title[data-project="007"] { --title-angle: 5deg; --title-skew: 4deg; }
@@ -72,7 +84,7 @@
   .home-page .identity__education { margin-top: 12px; font-size: 13px; }
   .home-page .identity__age, .home-page .identity__email { font-size: 13px; }
 }
-@media (max-width: 700px) {
+@media (max-width: 700px), (max-aspect-ratio: 1/1) {
   .home-page .gallery { min-height: 720px; }
   .home-page .identity { top: 25px; left: 24px; max-width: calc(100% - 48px); }
   .home-page .identity h1 { font-size: 30px; }
@@ -82,13 +94,18 @@
   .home-page .scene__background, .home-page .scene__far { top: -40%; height: 140%; background-size: auto 100%; }
   .home-page .scene__far { display: none; }
   .home-page .scene__lights { top: 10%; opacity: .6; }
-  .home-page .exhibit--statue { left: 50%; bottom: 40%; width: 43%; height: 34%; }
-  .home-page .exhibit--model { left: 17%; bottom: 48%; width: 17%; height: 14%; }
-  .home-page .exhibit--pistol { left: 83%; bottom: 48%; width: 14%; height: 13.5%; }
-  .home-page .exhibit--door { left: 15%; bottom: 22%; width: 20%; height: 23%; }
-  .home-page .exhibit--sign { left: 83%; bottom: 21%; width: 21%; height: 23%; }
+  .home-page .exhibit--train { left: 49%; bottom: 42%; width: 42%; height: 31%; }
+  .home-page .exhibit--statue { left: 84%; bottom: 48%; width: 23%; height: 21%; }
+  .home-page .exhibit--model { left: 14%; bottom: 46%; width: 19%; height: 14%; }
+  .home-page .exhibit--pistol { left: 53%; bottom: 14%; width: 16%; height: 17%; }
+  .home-page .exhibit--door { left: 18%; bottom: 17%; width: 22%; height: 23%; }
+  .home-page .exhibit--sign { left: 84%; bottom: 16%; width: 22%; height: 22%; }
+  .home-page .object-title[data-project="metro"] { margin-top: 0; }
+  .home-page .light--model { left: 14%; }
+  .home-page .light--statue { left: 84%; }
+  .home-page .light--pistol { left: 53%; }
   .home-page .object-title__name { font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .home-page .exhibit__edge, .home-page .object-title, .home-page .white-transition { transition: none; }
+  .home-page .train__rim, .home-page .exhibit__edge, .home-page .object-title, .home-page .white-transition { transition: none; }
 }

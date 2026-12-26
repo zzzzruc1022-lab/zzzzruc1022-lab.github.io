@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080b0c">
-  <meta name="description" content="张锦霖的关卡设计作品集：雷鸣神庙、关卡简图工坊、007 白盒复刻、楼上空房的噪音与月光当铺关卡拆解。">
+  <meta name="description" content="张锦霖的关卡设计作品集：不存在的地铁站、雷鸣神庙、关卡简图工坊、007 白盒复刻、楼上空房的噪音与月光当铺关卡拆解。">
   <title>张锦霖 · 关卡设计作品集</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -26,8 +26,49 @@
     <div class="scene__far" aria-hidden="true"></div>
     <div class="scene__lights" aria-hidden="true">
       <span class="light light--door"></span><span class="light light--model"></span>
-      <span class="light light--statue"></span><span class="light light--pistol"></span><span class="light light--sign"></span>
+      <span class="light light--train"></span><span class="light light--statue"></span><span class="light light--pistol"></span><span class="light light--sign"></span>
     </div>
+    <a class="exhibit exhibit--train" data-project="metro" data-title="不存在的地铁站" data-action="查看作品" href="metro/index.html" aria-label="不存在的地铁站，查看作品">
+      <svg class="train" viewBox="548 200 444 469" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <!-- The vehicle, its hit area and the lit rim use the same outline. Rails do not receive pointer events. -->
+          <path id="train-shell" d="M550 379L634 252C652 219 707 202 791 202C878 202 956 215 987 251L989 554Q989 558 984 558H971L970 578Q970 586 963 586H955V602Q955 606 951 606H943Q940 628 932 628H918Q912 628 909 607H880Q877 627 855 627H779Q762 625 756 605H691Q687 628 679 628H671Q663 628 659 608L632 593L610 557L550 491Z"/>
+          <clipPath id="train-crop">
+            <use href="#train-shell"/>
+          </clipPath>
+          <clipPath id="left-track"><path d="M714 599L686 653V659L678 664V667H713L715 661L711 658L734 601Z"/></clipPath>
+          <clipPath id="right-track">
+            <path d="M889 599L916 657L904 658V665H938L936 660L931 658L929 652L904 599Z"/>
+          </clipPath>
+          <linearGradient id="train-glint" x1="0" y1="0" x2="0" y2="1">
+            <stop stop-color="#fff" stop-opacity=".95"/>
+            <stop offset=".52" stop-color="#f5f7f7" stop-opacity=".78"/>
+            <stop offset="1" stop-color="#f5f7f7" stop-opacity=".22"/>
+          </linearGradient>
+          <filter id="feather" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+          <linearGradient id="reflectedLight" gradientUnits="userSpaceOnUse" x1="0" y1="668" x2="0" y2="701">
+            <stop stop-color="black"/>
+            <stop offset="1" stop-color="black" stop-opacity="0"/>
+          </linearGradient>
+          <mask id="reflection" maskUnits="userSpaceOnUse" x="540" y="668" width="515" height="214">
+            <g fill="white" filter="url(#feather)">
+              <ellipse cx="655" cy="731" rx="50" ry="81" transform="rotate(11 655 731)"/>
+              <ellipse cx="939" cy="733" rx="49" ry="83" transform="rotate(-8 939 733)"/>
+            </g>
+            <rect x="540" y="668" width="515" height="34" fill="url(#reflectedLight)"/>
+          </mask>
+        </defs>
+        <ellipse class="ground__light" cx="782" cy="636" rx="242" ry="42"/>
+        <path fill="black" opacity=".79" filter="url(#feather)" d="M553 489L640 601L978 589L960 629Q842 654 654 642Z"/>
+        <image href="assets/gallery/train-03.png" width="1586" height="992" mask="url(#reflection)"/>
+        <image href="assets/gallery/train-03.png" width="1586" height="992" clip-path="url(#left-track)" transform="translate(-30 0)"/>
+        <image href="assets/gallery/train-03.png" width="1586" height="992" clip-path="url(#right-track)" transform="translate(23 0)"/>
+        <image href="assets/gallery/train-03.png" width="1586" height="992" clip-path="url(#train-crop)"/>
+        <use href="#train-shell" class="train__rim" fill="none" stroke="url(#train-glint)" stroke-width="1.45" stroke-linejoin="round" />
+        <use href="#train-shell" class="train__hit" fill="transparent"/>
+      </svg>
+      <span class="visually-hidden">不存在的地铁站 · 查看作品</span>
+    </a>
     <a class="exhibit exhibit--statue" data-project="temple" data-title="雷鸣神庙" data-action="查看作品" href="作品集网站示意/index.html?view=portfolio" aria-label="雷鸣神庙，查看作品">
       <svg class="exhibit__ground" viewBox="0 50 1024 1449" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMax meet"><ellipse class="ground__light" cx="510" cy="1455" rx="610" ry="165"/><polygon class="ground__ambient" points="105,1406 220,1360 785,1360 927,1410 925,1485 570,1510 90,1474"/><path class="ground__contact" d="M 105,1430 260,1406 780,1403 921,1438 924,1468 744,1487 346,1490 104,1467 Z"/></svg>
       <svg class="exhibit__art" viewBox="0 50 1024 1449" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMax meet"><image href="assets/gallery/statue.webp" width="1024" height="1536"/></svg>
